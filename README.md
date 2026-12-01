@@ -23,6 +23,14 @@
 | 75 × 35 | [2 项](specs/75x35/10.md) | [3 项](specs/75x35/15.md) | — | — | [4 项](specs/75x35/24.md) | [3 项](specs/75x35/36.md) | [4 项](specs/75x35/50.md) | — | [2 项](specs/75x35/70.md) | — |
 | 83 × 40 | [2 项](specs/83x40/10.md) | [3 项](specs/83x40/15.md) | — | — | [4 项](specs/83x40/24.md) | [4 项](specs/83x40/36.md) | [4 项](specs/83x40/50.md) | — | [2 项](specs/83x40/70.md) | — |
 
+**按角度查看全部**
+
+[全部 10°](specs/by-angle/10.md) · [全部 15°](specs/by-angle/15.md) · [全部 17°](specs/by-angle/17.md) · [全部 20°](specs/by-angle/20.md) · [全部 24°](specs/by-angle/24.md) · [全部 36°](specs/by-angle/36.md) · [全部 50°](specs/by-angle/50.md) · [全部 60°](specs/by-angle/60.md) · [全部 70°](specs/by-angle/70.md) · [全部 80°](specs/by-angle/80.md)
+
+**按尺寸查看全部**
+
+[全部 20 × 11](specs/by-size/20x11.md) · [全部 20 × 12](specs/by-size/20x12.md) · [全部 25 × 13](specs/by-size/25x13.md) · [全部 30 × 15](specs/by-size/30x15.md) · [全部 30 × 16](specs/by-size/30x16.md) · [全部 35 × 16](specs/by-size/35x16.md) · [全部 40 × 19](specs/by-size/40x19.md) · [全部 45 × 21](specs/by-size/45x21.md) · [全部 50 × 24](specs/by-size/50x24.md) · [全部 55 × 25](specs/by-size/55x25.md) · [全部 62 × 30](specs/by-size/62x30.md) · [全部 68 × 32](specs/by-size/68x32.md) · [全部 75 × 35](specs/by-size/75x35.md) · [全部 83 × 40](specs/by-size/83x40.md)
+
 数据来自《麒麟-黑光透镜公模表（完整版-正式透镜模）》。每个唯一 ID 对应 `products/<唯一ID>/`。
 
 - `README.md` 展示现有 PN、型号、规格、用料和组件关系。
